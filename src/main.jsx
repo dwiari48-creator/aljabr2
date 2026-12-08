@@ -1,0 +1,15 @@
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import * as LucideReact from 'lucide-react';
+import './style.css';
+window.React = React;
+window.LucideReact = LucideReact;
+await import('../audio.js');
+await import('../gameData.js');
+await import('../algebraEngine.js');
+await import('../AlgebraPieces.jsx');
+await import('../ChallengeModal.jsx');
+await import('../FishingCanvas.jsx');
+await import('../ModalsAndSandbox.jsx');
+const { default: App } = await import('./App.jsx');
+createRoot(document.getElementById('root')).render(<React.StrictMode><App /></React.StrictMode>);
